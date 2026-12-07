@@ -136,29 +136,39 @@
     <div class="grid">
 
       <article class="card">
-        <div class="kicker">A/B testing · Segmentation</div>
-        <h3>Analyse e-commerce : test A/B et segmentation clients</h3>
-        <p>Une variante améliore-t-elle vraiment les ventes, et quels profils de clients faut-il cibler ?</p>
-        <ul>
-          <li>A/B test analysé par ANOVA sur plus de 20 000 transactions</li>
-          <li>Segmentation K-Means en 4 segments de clients</li>
-          <li>Recommandations par segment</li>
-        </ul>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">SciPy</span><span class="tag">scikit-learn</span></div>
-        <a class="more" href="https://github.com/amazightahir-collab/analyse-ecommerce-ab-test" target="_blank" rel="noopener">Voir le projet →</a>
+        <div class="kicker">EDA · ANOVA · Segmentation</div>
+        <h3>Analyse des ventes d'un e-commerce</h3>
+        <p>D'où vient le chiffre d'affaires, et quels clients faut-il traiter différemment ?</p>
+        <ul><li>Analyse de plus de 390 000 lignes de ventes sur 13 mois</li><li>ANOVA : le montant moyen des commandes varie fortement selon le pays</li><li>Segmentation K-Means de 4 338 clients en 4 groupes, avec une action marketing par segment</li></ul>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">statsmodels</span><span class="tag">scikit-learn</span></div>
+        <a class="more" href="https://github.com/amazightahir-collab/analyse-ventes-online-retail" target="_blank" rel="noopener">Voir le projet →</a>
+      </article>
+
+      <article class="card">
+        <div class="kicker">A/B testing · Inférence</div>
+        <h3>A/B test : la variante B convertit-elle mieux ?</h3>
+        <p>Faut-il déployer la nouvelle version à tous les utilisateurs ?</p>
+        <ul><li>z-test de proportion et intervalles de confiance à 95 %</li><li>Régression logistique ajustée sur le device, la source et l'âge</li><li>Conclusion : aucun gain mesurable, ne pas déployer B</li></ul>
+        <div class="tags"><span class="tag">Python</span><span class="tag">SciPy</span><span class="tag">statsmodels</span><span class="tag">Seaborn</span></div>
+        <a class="more" href="https://github.com/amazightahir-collab/ab-test-conversion" target="_blank" rel="noopener">Voir le projet →</a>
       </article>
 
       <article class="card">
         <div class="kicker">Exploration · Dataviz</div>
-        <h3>Exploration et data visualisation d'un dataset Kaggle</h3>
-        <p>Nettoyage, exploration et mise en récit d'un jeu de données de plus de 30 000 lignes.</p>
-        <ul>
-          <li>Nettoyage et contrôle qualité des données</li>
-          <li>Analyse exploratoire et visualisations</li>
-          <li>Synthèse des enseignements clés</li>
-        </ul>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Matplotlib</span></div>
+        <h3>Quels facteurs sont liés à un revenu > 50 K$ ?</h3>
+        <p>Analyse exploratoire du recensement américain (Kaggle).</p>
+        <ul><li>Nettoyage et contrôle qualité de 32 561 lignes</li><li>Création de variables (capital net, intensité de travail)</li><li>Visualisations et discrétisation des profils</li></ul>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span></div>
         <a class="more" href="https://github.com/amazightahir-collab/exploration-kaggle" target="_blank" rel="noopener">Voir le projet →</a>
+      </article>
+
+      <article class="card">
+        <div class="kicker">Automatisation · IA</div>
+        <h3>Bot email marketing avec n8n</h3>
+        <p>D'un brief de 5 lignes à un email prêt à envoyer, directement sur Telegram.</p>
+        <ul><li>Génération par un LLM avec sortie JSON structurée</li><li>Retouches en langage naturel et validation</li><li>Export en HTML responsive, envoi par Gmail</li></ul>
+        <div class="tags"><span class="tag">n8n</span><span class="tag">LLM</span><span class="tag">JavaScript</span><span class="tag">Telegram</span></div>
+        <a class="more" href="https://github.com/amazightahir-collab/n8n-email-marketing-bot" target="_blank" rel="noopener">Voir le projet →</a>
       </article>
 
       <!-- Pour ajouter un projet : copie un bloc <article class="card"> ... </article> ci-dessus et remplace le contenu. -->
